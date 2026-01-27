@@ -1,0 +1,12 @@
+/.idea
+/data
+/models
+/pdf2txt
+/srt2epub
+/ts
+/txt2sentence
+.idea
+/pipeline/audio
+/pipeline/book
+/pipeline/cache
+/pipeline/epub
