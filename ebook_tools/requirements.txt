@@ -1,0 +1,14 @@
+# 电子书处理工具库依赖
+
+# 核心依赖
+pymupdf>=1.23.0          # PDF处理 (import fitz)
+regex>=2023.0.0          # 正则表达式增强
+
+# 文本语义分割
+wtpsplit-lite>=1.0.0     # SaT句级分割模型
+
+# 语音对齐
+stable-whisper>=3.0.0    # Whisper语音识别与对齐
+
+# 可选：完整whisper支持
+openai-whisper>=20231117
